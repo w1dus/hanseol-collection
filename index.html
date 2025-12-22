@@ -16,6 +16,7 @@
         <script type="text/javascript" src="./script/swiper.min.js"></script>
         <script type="text/javascript" src="./script/customBoard.js"></script>
         <script type="text/javascript" src="./script/common_jp.js"></script>
+        <script type="text/javascript" src="./script/smooth-scrollbar.js"></script>
         <!-- 패럴렉스 -->
         <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollSmoother.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
@@ -23,24 +24,27 @@
         <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.1/ScrollToPlugin.min.js"></script>
     </head>
     <body>
-        <!--헤더 { -->
+        <!--헤더 { 
+            <header></header> main active는 메인페이지에만 크래스 넣어주세요
+            메뉴에 scroll-move 클레스는 메인페이지에서만 넣어주세요.    
+        -->
             <header class="main active">
                 <div class="inner">
                     <a href="./index.html"><img src="./img/common/logo.svg" alt="법무법인 한설" class="logo"/></a>
                     <ul class="menu-list">
-                        <li><a href="#" class="scroll-move">문제점</a></li>
+                        <li><a href="./index.html#menu1" class="scroll-move">문제점</a></li>
                         <li class="dot"><img src="./img/common/header-dot.svg" alt="•" class="dot"/></li>
-                        <li><a href="#" class="scroll-move">차별성</a></li>
+                        <li><a href="./index.html#menu2" class="scroll-move">차별성</a></li>
                         <li class="dot"><img src="./img/common/header-dot.svg" alt="•" class="dot"/></li>
-                        <li><a href="#" class="scroll-move">한설 전담센터</a></li>
+                        <li><a href="./index.html#menu3" class="scroll-move">한설 전담센터</a></li>
                         <li class="dot"><img src="./img/common/header-dot.svg" alt="•" class="dot"/></li>
-                        <li><a href="#" class="scroll-move">프로세스</a></li>
+                        <li><a href="./index.html#menu4" class="scroll-move">프로세스</a></li>
                         <li class="dot"><img src="./img/common/header-dot.svg" alt="•" class="dot"/></li>
-                        <li><a href="#" class="scroll-move">비용안내</a></li>
+                        <li><a href="./index.html#menu5" class="scroll-move">비용안내</a></li>
                         <li class="dot"><img src="./img/common/header-dot.svg" alt="•" class="dot"/></li>
-                        <li><a href="#" class="scroll-move">실제사례</a></li>
+                        <li><a href="./index.html#menu6" class="scroll-move">실제사례</a></li>
                         <li class="dot"><img src="./img/common/header-dot.svg" alt="•" class="dot"/></li>
-                        <li><a href="#" class="scroll-move">FAQ</a></li>
+                        <li><a href="./index.html#menu7" class="scroll-move">FAQ</a></li>
                     </ul>
                     <div class="menu-wrap">
                         <a href="tel:02-582-1470" class="tel-box">
@@ -65,13 +69,13 @@
                     </button>
                 </div>
                 <ul class="menu-list">
-                    <li><a href="#" class="item scroll-move">문제점</a></li>
-                    <li><a href="#" class="item scroll-move">차별성</a></li>
-                    <li><a href="#" class="item scroll-move">한설 전담센터</a></li>
-                    <li><a href="#" class="item scroll-move">프로세스</a></li>
-                    <li><a href="#" class="item scroll-move">비용안내</a></li>
-                    <li><a href="#" class="item scroll-move">실제사례</a></li>
-                    <li><a href="#" class="item scroll-move">FAQ</a></li>
+                    <li><a href="./index.html#menu1" class="item scroll-move">문제점</a></li>
+                    <li><a href="./index.html#menu2" class="item scroll-move">차별성</a></li>
+                    <li><a href="./index.html#menu3" class="item scroll-move">한설 전담센터</a></li>
+                    <li><a href="./index.html#menu4" class="item scroll-move">프로세스</a></li>
+                    <li><a href="./index.html#menu5" class="item scroll-move">비용안내</a></li>
+                    <li><a href="./index.html#menu6" class="item scroll-move">실제사례</a></li>
+                    <li><a href="./index.html#menu7" class="item scroll-move">FAQ</a></li>
                 </ul>
             </section>
             <section class="slide-close-bg"></section>
@@ -83,7 +87,7 @@
                 
                 <!-- 메인 { -->
                     <main class="main">
-                        <section class="banner-section">
+                        <section class="banner-section ani" id="menu1">
                             <div class="inner">
                                 <div class="blur-div">
                                     <img src="./img/main/banner-section/bubble.svg" alt="내 돈 받는데 돈이 필요한가요?" class="bubble" />
@@ -138,7 +142,7 @@
                                 </div>
                             </div>
                         </section>
-                        <section class="allinone-section">
+                        <section class="allinone-section ani" id="menu2">
                             <div class="inner">
                                 <h2 class="main-title">법무법인 한설 <br class="moBr"/><b class="gold">추심/집행전담센터</b></h2>
                                 <div class="label">지급명령(소제기) + 집행 all-in-one 서비스</div>
@@ -155,7 +159,7 @@
                                 </div>
                             </div>
                         </section>
-                        <section class="representative-section">
+                        <section class="representative-section ani">
                             <div class="inner">
                                 <img src="./img/main/representative-section/quotes.svg" alt="따옴표" class="icon" />
                                 <h2 class="main-title">대한변호사협회 인증 <br class="moBr"/><span class="gold">"손해배상 전문"</span> 대표변호사</h2>
@@ -210,7 +214,7 @@
                                         채권의 근거 진단부터 판결 이후 실제 회수 단계까지<br/>
                                         채권과 법률비용의 ‘실질적 회수’를 목표로 한 <b class="gold">원스톱 손해배상·집행 전략 서비스 제공</b>
                                     </div>
-                                    <a href="#" class="btn-a">
+                                    <a href="#" class="btn-a popup1-btn">
                                         <span class="info">채권 진단부터 집행까지, 왜 결과가 다른지</span>
                                         <div class="text">손해배상 전문 변호사란 ?</div>
                                         <img src="./img/main/representative-section/right-arrow.svg" alt=">" class="icon" />
@@ -218,7 +222,7 @@
                                 </div>
                             </div>
                         </section>
-                        <section class="representative-section reverse">
+                        <section class="representative-section reverse ani">
                             <div class="inner">
                                 <img src="./img/main/representative-section/quotes.svg" alt="따옴표" class="icon" />
                                 <h2 class="main-title">서류가 아닌, 집행 현장을 아는 <br class="moBr"/><span class="gold">"집행관 출신"</span> 법무사</h2>
@@ -273,7 +277,7 @@
                                         법원 실무 경험을 바탕으로 집행 현장에서 통하는 전략과<br/>
                                         <b>선임료까지 회수 가능성을 고려한 <span class="gold">현실적인 집행·비용 설계 서비스 제공</span></b>
                                     </div>
-                                    <a href="#" class="btn-a">
+                                    <a href="#" class="btn-a popup2-btn">
                                         <span class="info">집행 현장에서 결과가 갈리는 이유</span>
                                         <div class="text">집행관 출신 법무사란 ?</div>
                                         <img src="./img/main/representative-section/right-arrow.svg" alt=">" class="icon" />
@@ -281,7 +285,7 @@
                                 </div>
                             </div>
                         </section>
-                        <section class="design-section">
+                        <section class="design-section ani" id="menu3">
                             <div class="inner">
                                 <img src="./img/main/representative-section/quotes.svg" alt="따옴표" class="icon" />
                                 <h2 class="main-title">채권·절차·비용까지, <br class="moBr"/><b>처음부터 다르게 설계합니다</b></h2>
@@ -346,7 +350,7 @@
                                 </div>
                             </div>
                         </section>
-                        <section class="guide-section">
+                        <section class="guide-section ani" id="menu4">
                             <div class="inner">
                                 <img src="./img/main/guide-section/quotes.svg" alt="따옴표" class="quotes" />
                                 <h2 class="main-title">지급명령부터 회수까지 - <br class="moBr"/><b>지급명령 절차 완전 가이드</b></h2>
@@ -525,7 +529,7 @@
                                 </div>
                             </div>
                         </section>
-                        <section class="success-section">
+                        <section class="success-section ani" id="menu5">
                             <div class="inner">
                                 <img src="./img/main/representative-section/quotes.svg" alt="따옴표" class="icon">
                                 <h2 class="main-title">회수되지 않으면,<br class="moBr"/><b>성공보수도 없습니다.</b></h2>
@@ -671,11 +675,11 @@
                                     <div class="bar"></div>
                                 </div>
                                 <div class="btn-wrap">
-                                    <a href="#" class="link-btn">상세내역 확인하기</a>
+                                    <a href="#" class="popup3-btn link-btn">상세내역 확인하기</a>
                                 </div>
                             </div>
                         </section>
-                        <section class="collect-section">
+                        <section class="collect-section ani" id="menu6">
                             <div class="inner">
                                 <img src="./img/main/representative-section/quotes.svg" alt="따옴표" class="icon">
                                 <h2 class="main-title">적은 돈이라도 <br class="moBr"/><b>끝까지 회수합니다</b></h2>
@@ -752,7 +756,7 @@
                                 </ul>
                             </div>
                         </section>
-                        <section class="qna-section">
+                        <section class="qna-section ani" id="menu7">
                             <div class="inner">
                                 <img src="./img/main/representative-section/quotes.svg" alt="따옴표" class="icon">
                                 <h2 class="main-title">내 상황도 가능할까 ? <br class="moBr"/><b>궁금하신 점을 풀어드립니다.</b></h2>
@@ -860,7 +864,7 @@
                                 </ul>
                             </div>
                         </section>
-                        <section class="apply-section">
+                        <section class="apply-section ani">
                             <div class="inner">
                                 <img src="./img/main/representative-section/quotes.svg" alt="따옴표" class="icon">
                                 <h2 class="main-title">지금 바로 <br class="moBr"/><b>나의 채권을 진단받아 보세요</b></h2>
@@ -959,14 +963,14 @@
         </main>
 
         <!-- 고경필 대표변호사 [손해배상 전문 대표변호사] { -->
-            <section class="lawyer-popup-section">
+            <section class="lawyer-popup-section popup1">
                 <article class="popupcontent-arti">
                     <div class="btn-wrap">
                         <button type="button" class="close-btn">
                             <img src="./img/main/lawyer-popup-section/close-icon.svg" alt="닫기" class="icon" />
                         </button>
                     </div>
-                    <div class="scroll-div">
+                    <div class="scroll-div my-scrollbar">
                         <div class="top-title">고경필 대표변호사 [손해배상 전문 대표변호사]</div>
                         <div class="content-wrap">
 
@@ -1156,14 +1160,14 @@
         <!-- } -->
 
         <!-- 황원 (前)사무국장 [법원 부이사관(3급)을 역임한 집행관/경매참여관 출신 법무사] { -->
-            <section class="lawyer-popup-section ">
+            <section class="lawyer-popup-section popup2">
                 <article class="popupcontent-arti">
                     <div class="btn-wrap">
                         <button type="button" class="close-btn">
                             <img src="./img/main/lawyer-popup-section/close-icon.svg" alt="닫기" class="icon" />
                         </button>
                     </div>
-                    <div class="scroll-div">
+                    <div class="scroll-div my-scrollbar">
                         <div class="top-title">황원 (前)사무국장 [법원 부이사관(3급)을 역임한 집행관/경매참여관 출신 법무사]</div>
                         <div class="content-wrap">
 
@@ -1267,58 +1271,114 @@
         <!-- } -->
 
         <!-- 서비스 상세 이용요금 안내{ -->
-            <section class="service-popup-section">
+            <section class="service-popup-section popup3">
                 <article class="content-arti">
                     <div class="btn-wrap">
                         <button type="button" class="close-btn">
                             <img src="./img/main/lawyer-popup-section/close-icon.svg" alt="x" class="icon" />
                         </button>
                     </div>
-                    <div class="content-div">
-                        <div class="title-div">서비스 상세 이용요금 안내</div>
-                        <div class="table-div">
-                            <div class="box box1 bg1">항목</div>
-                            <div class="box box2 bg1"><b class="bold yello">지급명령 서비스</b></div>
-                            <div class="box box3 bg1"><b class="bold yello">집행 서비스</b></div>
-                            <div class="box box4 bg1"><b class="bold yello">지급명령 + 집행 통합서비스</b></div>
-                        </div>
-                        <div class="content-div">
-                            <div class="box box1 bg2">진행내용</div>
-                            <div class="box box2 bg2">
-                                채권액과 상황에 따른 맞춤식<br/>
-                                지급명령신청서 제출 및 확정<br/>
-                                <span class="gray">
-                                    (법원의 보정명령 등 지급명령결정 전까지의<br/>
-                                    모든 절차를 추가비용 없이 전부 포함)
-                                </span>
+                    <div class="content-div my-scrollbar">
+                        <article class="pc">
+                            <div class="title-div">서비스 상세 이용요금 안내</div>
+                            <div class="table-div">
+                                <div class="box box1 bg1">항목</div>
+                                <div class="box box2 bg1"><b class="bold yello">지급명령 서비스</b></div>
+                                <div class="box box2 bg1"><b class="bold yello">집행 서비스</b></div>
+                                <div class="box box2 bg1"><b class="bold yello">지급명령 + 집행 통합서비스</b></div>
                             </div>
-                            <div class="box box3 bg2">
-                                공정증서, 판결문 등 “집행권원”있을 경우 <br/>
-                                채권 등 압류/추심신청, 유체동산압류신청 등 <br/>
-                                집행신청, 재산명시/조회신청 및 채무 <br/>
-                                불이행자명부 등재신청 등 <br/>
-                                채권액과 상황에 맞는 최선의 집행 서비스
+                            <div class="table-div">
+                                <div class="box box1 bg2">진행내용</div>
+                                <div class="box box2 bg2">
+                                    <p>
+                                        채권액과 상황에 따른 맞춤식<br/>
+                                        지급명령신청서 제출 및 확정<br/>
+                                        <span class="gray">
+                                            (법원의 보정명령 등 지급명령결정 전까지의<br/>
+                                            모든 절차를 추가비용 없이 전부 포함)
+                                        </span>
+                                    </p>
+                                </div>
+                                <div class="box box2 bg2">
+                                    <p>
+                                        공정증서, 판결문 등 “집행권원”있을 경우 <br/>
+                                        채권 등 압류/추심신청, 유체동산압류신청 등 <br/>
+                                        집행신청, 재산명시/조회신청 및 채무 <br/>
+                                        불이행자명부 등재신청 등 <br/>
+                                        채권액과 상황에 맞는 최선의 집행 서비스
+                                    </p>
+                                </div>
+                                <div class="box box2 bg2">
+                                    <p>
+                                        지급명령 + 강제집행절차를 <br/>
+                                        일괄적으로 연계 진행
+                                    </p>
+                                </div>
                             </div>
-                            <div class="box box4 bg2">
-                                지급명령 + 강제집행절차를 <br/>
-                                일괄적으로 연계 진행
+                            <div class="table-div">
+                                <div class="box box1 bg2">착수금</div>
+                                <div class="box box2 bg2">
+                                    <b>10만원부터</b>
+                                </div>
+                                <div class="box box2 bg2">
+                                    <b>10만원부터</b>
+                                </div>
+                                <div class="box box2 bg2">
+                                    <b>
+                                        지급명령(10만원~) <br/>
+                                        + 강제집행(10만원~)
+                                    </b>
+                                </div>
                             </div>
-                        </div>
-                        <div class="content-div">
-                            <div class="box box1 bg2">착수금</div>
-                            <div class="box box2 bg2">
-                                <b>10만원부터</b>
+                            <div class="table-div">
+                                <div class="box box1 bg1">항목</div>
+                                <div class="box box3 bg1"><b class="bold yello">지급명령 or 소송(이의신청) + 집행 통합 서비스</b></div>
                             </div>
-                            <div class="box box3 bg2">
-                                <b>10만원부터</b>
+                            <div class="table-div">
+                                <div class="box box1 bg2">진행내용</div>
+                                <div class="box box4 bg2">
+                                    <p>
+                                        변호사가 직접 법정 출석, 서면 작성 및 제출 <br/>
+                                        + 판결선고 시 소송비용확정신청(무료 포함) <br/>
+                                        + 강제집행절차를 일괄적으로 연계 진행
+                                    </p>
+                                </div>
+                                <div class="box box4 bg2">
+                                    <p>
+                                        변호사가 직접 법정 출석, 서면 작성 및 제출 <br/>
+                                        + 판결선고 시 소송비용확정신청(무료 포함) <br/>
+                                        + 강제집행절차를 일괄적으로 연계 진행
+                                    </p>
+                                </div>
                             </div>
-                            <div class="box box4 bg2">
-                                <b>
-                                    지급명령(10만원~) <br/>
-                                    + 강제집행(10만원~)
-                                </b>
+                            <div class="table-div">
+                                <div class="box box1 bg2">착수금</div>
+                                <div class="box box4 bg2">
+                                    <p>
+                                        <b>100만원부터</b><br/>
+                                        <span class="gray">
+                                            (승소시 채무자로부터 소송비용을 보전받기 위한 <br/>
+                                            소송비용확정결정신청 추가비용 없이 포함)<br/>
+                                        </span>
+                                        <span class="gray">
+                                            (이미 지출하신 지급명령 선임료를 본 소송 비용에 포함시켜드립니다)
+                                        </span>
+                                    </p>
+                                </div>
+                                <div class="box box4 bg2">
+                                    <p>
+                                        <b>100만원부터</b><br/>
+                                        <span class="gray">
+                                            (승소시 채무자로부터 소송비용을 보전받기 위한 <br/>
+                                            소송비용확정결정신청 추가비용 없이 포함)
+                                        </span>
+                                    </p>
+                                </div>
                             </div>
-                        </div>
+                        </article>
+                        <article class="mo">
+                            <img src="./img/main/service-popup-section/mobile-popup.png" alt="모바일팝업" class="" />
+                        </article>
                     </div>
                 </article>
             </section>
